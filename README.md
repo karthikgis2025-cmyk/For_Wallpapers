@@ -1,1 +1,1 @@
-For ricing people and people wanting a good wallpaper for their computers.
+People wanting a good wallpapers for their computers.
